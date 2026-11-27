@@ -1,0 +1,1 @@
+import{jsx}from'react/jsx-runtime';import{getSettings}from'@/lib/settings';import _0x2fd9db from'@/components/AccountClient';const dynamic='force-dynamic';function AccountPage(){return jsx(AccountClientWrapper,{});}async function AccountClientWrapper(){const _0x333f9b=await getSettings();return jsx(_0x2fd9db,{'settings':_0x333f9b});}export{AccountPage as default,dynamic};

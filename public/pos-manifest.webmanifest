@@ -1,0 +1,19 @@
+{
+  "name": "نيترو POS — نقطة البيع",
+  "short_name": "نيترو POS",
+  "description": "نظام كاشير متجر نيترو ستور",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/pos",
+  "scope": "/pos",
+  "id": "/pos",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0e14",
+  "theme_color": "#0b0e14",
+  "icons": [
+    { "src": "/pos-icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/pos-icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/pos-icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

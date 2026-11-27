@@ -1,0 +1,1 @@
+const metadata={'robots':{'index':![],'follow':![]}};function AdminLayout({children:_0x508c11}){return _0x508c11;}export{AdminLayout as default,metadata};

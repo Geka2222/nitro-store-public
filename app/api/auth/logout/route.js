@@ -1,0 +1,1 @@
+import{NextResponse}from'next/server';import{clearCookie}from'@/lib/auth';const runtime='nodejs';async function POST(){return clearCookie('ps_session'),NextResponse['json']({'ok':!![]});}export{POST,runtime};
