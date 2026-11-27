@@ -1,1 +1,1 @@
-import{jsx}from'react/jsx-runtime';import _0x1ed2b7 from'./PosApp';function Page(){return jsx(_0x1ed2b7,{});}export{Page as default};
+import{jsx}from'react/jsx-runtime';import _0x326e20 from'./PosApp';function Page(){return jsx(_0x326e20,{});}export{Page as default};

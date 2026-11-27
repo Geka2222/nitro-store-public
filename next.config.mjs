@@ -35,6 +35,8 @@ const nextConfig = {
         ],
       },
       { source: '/(sw.js|pos-sw.js|build.json|manifest.webmanifest|pos-manifest.webmanifest)', headers: [{ key: 'Cache-Control', value: 'no-cache, no-store, must-revalidate' }] },
+      { source: '/(pos|admin|cart|checkout|account|track)/:path*', headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] },
+      { source: '/(pos|admin|cart|checkout|account|track)', headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] },
       { source: '/api/(.*)', headers: [{ key: 'Cache-Control', value: 'no-store' }] },
     ];
   },

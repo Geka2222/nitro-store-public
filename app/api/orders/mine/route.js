@@ -1,4 +1,4 @@
-import{NextResponse}from'next/server';import{getSql}from'@/lib/db';import{getCustomer}from'@/lib/auth';const runtime='nodejs',dynamic='force-dynamic';async function GET(){const _0x56d39e=getCustomer();if(!_0x56d39e)return NextResponse['json']({'orders':[]});try{const _0xb6ecb5=await getSql()`
+import{NextResponse}from'next/server';import{getSql}from'@/lib/db';import{getCustomer}from'@/lib/auth';const runtime='nodejs',dynamic='force-dynamic';async function GET(){const _0x2d3c56=getCustomer();if(!_0x2d3c56)return NextResponse['json']({'orders':[]});try{const _0x17c8bf=await getSql()`
       SELECT o.order_no, o.status, o.total, o.phone, o.created_at,
         (SELECT count(*) FROM order_items i WHERE i.order_id = o.id) AS item_count
-      FROM orders o WHERE o.customer_id = ${_0x56d39e['cid']} ORDER BY o.created_at DESC`;return NextResponse['json']({'orders':_0xb6ecb5});}catch{return NextResponse['json']({'orders':[]});}}export{GET,dynamic,runtime};
+      FROM orders o WHERE o.customer_id = ${_0x2d3c56['cid']} ORDER BY o.created_at DESC`;return NextResponse['json']({'orders':_0x17c8bf});}catch{return NextResponse['json']({'orders':[]});}}export{GET,dynamic,runtime};

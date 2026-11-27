@@ -1,0 +1,1 @@
+function robots(){return{'rules':[{'userAgent':'*','allow':'/','disallow':['/pos','/admin','/api/','/cart','/checkout','/account','/track']}],'sitemap':'https://nitrostore.vercel.app/sitemap.xml','host':'https://nitrostore.vercel.app'};}export{robots as default};
